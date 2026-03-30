@@ -1,0 +1,6 @@
+spring:
+  security:
+    oauth2:
+      resourceserver:
+        jwt:
+          issuer-uri: ${COGNITO_AUTHORITY:https://cognito-idp.region.amazonaws.com/${COGNITO_USER_POOL_ID}}

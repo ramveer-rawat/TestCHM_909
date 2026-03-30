@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: spring-boot-api-template
+  profiles:
+    active: local
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health, prometheus
+  endpoint:
+    health:
+      sh
